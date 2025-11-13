@@ -1,0 +1,480 @@
+{
+  "aboutUs": {
+    "company": {
+    "name": "Smackcoders",
+    "about": {
+      "description": "Smackcoders is a technology company specializing in developing integration solutions and plugins to bridge gaps between various business applications. The company focuses on helping businesses manage scattered information across different tools by creating products that connect CRM, CMS, and HRM systems.",
+      "mission": "To reduce technology headaches and enhance productivity for businesses by providing seamless integration solutions",
+      "foundingYear": 2011,
+      "founder": "Fenzik Joseph",
+      "coreValues": [
+        "Innovation",
+        "Customer Focus",
+        "Quality",
+        "Collaboration"
+      ]
+    },
+    "howWeStarted": {
+      "problemStatement": "Businesses use various tools to manage their information and achieve their goals. This results in the scattering of information in different applications. It became difficult and frustrating to manage. Countless hours needed to be spent to get these applications to work together.",
+      "mission": "We started our journey with passion and aim to bridge the gaps between the scattered services.",
+      "evolution": "We crafted products that connect different applications on CRM, CMS, and HRM domains. We specialize in WordPress plugins, Vtiger CRM integrations, Magento extensions, and OrangeHRM solutions. In addition to developing products, we realized our customers needed more than the products we develop. So we started dedicating a great deal of time to services over customizations of our applications and services that are specific to our customers."
+    },
+    "founderAndPartners": {
+      "team": [
+        {
+          "name": "Fenzik Joseph",
+          "role": "CEO and founder of Smackcoders",
+          "bio": "The CEO and founding father of Smackcoders. Founded the company with the aim of helping businesses grow with his findings. His main intention is to reduce technology headaches and enhance productivity. He is a technophile who contributed to the open-source community as a freelancer and an entrepreneur.",
+          "image": "fenzik photo"
+        },
+        {
+          "name": "Ranjith Kumar",
+          "role": "Partner",
+          "bio": "Ranjith is a versatile and result-oriented person. He is the founder and CEO of Bevywise Networks, which develops software for the Internet of things. He has hands-on experience in handling Product Management, Customer Relationship, and release management at Zoho."
+         
+        },
+        {
+          "name": "Subha Celin",
+          "role": "Partner",
+          "bio": "Subha Celin is a enthusiastic individual and has expertise in Management. She plays a key role in determining company policies regarding quality, health, and safety. She is proficient in building and retaining high-performance teams by hiring and motivating skilled professionals.",
+          "image": "subha photo"
+        }
+      ]
+    },
+    "companyTimeline": {
+      "philosophy": "It takes time to build great things. We also took our time building beneficial software. In the beginning, we offered a smaller number of WordPress & CRM products. Upon its success in the continuous year, we built many custom plugins, add-ons, modules, and extensions for WordPress, Magento, Vtiger CRM, SuiteCRM, SugarCRM, and OrangeHRM. We believe our products meet the common requirements of online businesses. Using the knowledge and experience we gained, we engaged in various services and solutions for clients to achieve their business goals.",
+      "milestones": [
+        {
+          "date": "2011",
+          "event": "Smackcoders was founded and began its journey. Fenzik headed a small team and started working on the initial prototype of the products."
+        },
+        {
+          "date": "May 2012",
+          "event": "Smackcoders stepped into the WordPress world and launched the first product WP Tiger plugin. The plugin captures visitors’ data from WordPress to Vtiger CRM."
+        },
+        {
+          "date": "October 2012",
+          "event": "Later we launched a new WordPress plugin – WP Ultimate CSV Importer. This eases the data import process into WordPress website from any CSV file."
+        },
+        {
+          "date": "January 2013",
+          "event": "We launched the second major product – Vtiger Mailchimp Integration. It lets you sync all the Mailchimp information to the Vtiger CRM."
+        },
+        {
+          "date": "February 2013",
+          "event": "In the next month, we have launched another new integration product, – Vtiger QuickBooks Integration. This streamlines data sync between Vtiger and QuickBooks accounting software."
+        },
+        {
+          "date": "May 2013",
+          "event": "We released the Magento Vtiger Bidirectional Connector. Magento and Vtiger integration extension connects your eCommerce Magento store with Vtiger CRM and lets you sync data between the two platforms."
+        },
+        {
+          "date": "June 2013",
+          "event": "We extended our borders and entered the HRM world. Soon we developed the Vtiger HR Management product and showcased it in our product list. This HRM extension allows you to manage all the HR activities right from your CRM."
+        },
+        {
+          "date": "August 2013",
+          "event": "We brought out the Payroll module for OrangeHRM that automates and simplifies employee payroll calculations. This extension got more attraction from the audience. Vtiger Google Calendar Sync was launched live. Syncing calendar with CRM is effective for efficient organization of all activities in one place."
+        },
+        {
+          "date": "November 2013",
+          "event": "Xero Vtiger Integration product came out which connects and sync data bidirectionally between Xero Accounting software and CRM."
+        },
+        {
+          "date": "May 2014",
+          "event": "Upgraded Vtiger Mailchimp Integration for the Vtiger CRM 6."
+        },
+        {
+          "date": "July 2014",
+          "event": "The next major version released for WordPress Leads Builder for CRM with new upgrades and bug fixes."
+        },
+        {
+          "date": "November 2015",
+          "event": "We rolled out the new plugin Email Customizer for WooCommerce. Email Customizer offers customizable WooCommerce order email templates."
+        },
+        {
+          "date": "June 2016",
+          "event": "We improved Payroll for OrangeHRM by adding support for loan and appraisal management."
+        },
+        {
+          "date": "August 2016",
+          "event": "Launched Vtiger Duplicate check extension. This extension checks and arrests duplicates whilst the time of record creation."
+        },
+        {
+          "date": "September 2016",
+          "event": "Rolled out Address Lookup for Vtiger product. It is built in an effort to offer a hassle-free CRM address filling."
+        },
+        {
+          "date": "October 2016",
+          "event": "Launched WP HelpDesk Integration plugin. A tool to capture all the customer support queries from WordPress website to different HelpDesk. Upgraded release of WP Leads Builder for CRM with the support of SuiteCRM and Zoho CRM Plus."
+        },
+        {
+          "date": "March 2017",
+          "event": "Mail Plus extension was released in March 2017. A tool to deliver mails that skips spam folders & reaches directly to customer inbox."
+        },
+        {
+          "date": "April 2017",
+          "event": "Email Plus – to simplify the hassles of sales reps. It brings your email account right inside your CRM and brings all your communication in one place."
+        },
+        {
+          "date": "May 2017",
+          "event": "PDF Maker – With this extension, you can get rid of boring Inventory PDF templates that you can create or design on your own."
+        },
+        {
+          "date": "June 2017",
+          "event": "We expanded our operations to the United States."
+        },
+        {
+          "date": "July 2017",
+          "event": "Released Magento2 Vtiger Connector. This integration easily connects Magento2 store with VtigerCRM and streamlines data flow between applications."
+        },
+        {
+          "date": "August 2017",
+          "event": "We launched three SuiteCRM Integrations: SuiteCRM Mailchimp Integration, Address Autocomplete, and QuickBooks SuiteCRM Integration."
+        },
+        {
+          "date": "September 2017",
+          "event": "Deployed two more SuiteCRM integrations: Duplicate Check for SuiteCRM and SuiteCRM Duplicate Merger. Officially launched a new WordPress product – Ultimate Exporter."
+        },
+        {
+          "date": "November 2017",
+          "event": "Asterisk Integration for Vtiger – Make calls with customers and better engage with them right from your CRM."
+        },
+        {
+          "date": "March 2018",
+          "event": "Asterisk Integration for Vtiger Extension – Call with customers and ideally communicate with them right from your CRM."
+        },
+        {
+          "date": "June 2020",
+          "event": "Upgraded Vtiger Mailchimp Integration Extension. Added some required features. We renamed the extension as Vtiger MailChimp Plus Integration."
+        },
+        {
+          "date": "July 2020",
+          "event": "Extensions for Joforce CRM – we have released 16 modules for our CRM."
+        },
+        {
+          "date": "January 2021",
+          "event": "Launched the plugin ‘Tools Engine’. A free WordPress plugin that simplified the creation of custom fields and custom posts."
+        },
+        {
+          "date": "February 2021",
+          "event": "We released the Alpha version of Joforce CRM which is Joforce 2.0. We refactored the CRM by adding a brand new UI and fixing reported bugs. Our WordPress team released the Advanced Media Manager plugin for free WordPress users."
+        },
+        {
+          "date": "March 2021",
+          "event": "We unveiled two powerful WordPress plugins: All-in-one Performance Accelerator and CRM Connector Plus."
+        },
+        {
+          "date": "August 2021",
+          "event": "Our team launched a new extension for Zoho CRM users. QuickBooks and Zoho CRM Integration extension syncs Contacts, Invoices, Quotes, Sales Orders, and more module records."
+        },
+        {
+          "date": "November 2021",
+          "event": "We launched the Email Design Studio plugin. Email Design Studio – Customize your default WP & WooCommerce email templates with prebuilt unique email designs better than your competitors."
+        },
+        {
+          "date": "2022",
+          "event": "We released three extensions for Zoho CRM – QuickBooks Extension for Zoho CRM, Mailchimp Extension for Zoho CRM, and Zoho CRM Xero Integration."
+        }
+      ]
+    },
+    "ourCulture": {
+      "description": "We provide a hybrid work environment. This makes our team work efficiently, and productively. We always encourage a collaborative work mode between teams that results in team development and company development. We believe “Great things in business are never done by one person. They’re done by a team of people”.",
+      "keyAttributes": [
+        "Flexible",
+        "Collaborative"
+      ]
+    }
+  },
+  "our plugins":{
+  "premiumWordPressProducts": {
+    "introduction": "Discover premium WordPress plugins and extensions. Our WordPress import and export tools simplify data management, making transferring content between sites or backing up your valuable data effortless. Boost business efficiency with our CRM lead capture plugin for WordPress, enabling seamless integration with your customer relationship management system to capture and nurture leads effortlessly. Enhance WordPress customer support with our helpdesk integration, ensuring a smooth flow of information and providing a superior experience to your users. Explore premium WordPress plugins to enhance your site's functionality and take it to the next level.",
+    "products": [
+      {
+        "name": "WP Ultimate CSV Importer Pro",
+        "price": "$299.00",
+        "description": "Advanced CSV import tool for WordPress"
+      },
+      {
+        "name": "WP Ultimate Exporter",
+        "price": "$99.00",
+        "description": "Comprehensive data export solution for WordPress"
+      },
+      {
+        "name": "WordPress Leads Builder for any CRM",
+        "price": "$99.00",
+        "description": "CRM lead capture and integration plugin"
+      },
+      {
+        "name": "WP Follow Up Emails",
+        "price": "$99.00",
+        "description": "Email automation and follow-up system"
+      },
+      {
+        "name": "AIO WP Media Library Manager",
+        "price": "$99.00",
+        "description": "Complete media management and organization tool"
+      }
+    ],
+    "installationGuide": {
+      "title": "How to Install WordPress Plugins",
+      "steps": [
+        "Log into your WordPress site and navigate to the Plugin section of your dashboard",
+        "Click the 'Add New' button from the top",
+        "Type the name of the plugin you want to install into the search bar",
+        "Once you've located the desired plugin, click on the Install Now button",
+        "After installation completes, click on the Activate Plugin link to activate the plugin on your site"
+      ]
+    },
+    "uninstallationGuide": {
+      "title": "How to Uninstall WordPress Plugins",
+      "steps": [
+        "Deactivate the selected plugin from the Plugins page in your WordPress dashboard",
+        "Delete the plugin from the Plugins page or",
+        "Delete the plugin's folder from your WordPress site's wp-content/plugins directory"
+      ]
+    },
+    "manualUpdateGuide": {
+      "title": "How to Manually Update WordPress Plugins",
+      "steps": [
+        "Deactivate the plugin you want to update from the Plugins page",
+        "Delete the old plugin files from your server using FTP or your hosting control panel",
+        "Upload the new plugin version files to the wp-content/plugins directory",
+        "Activate the updated plugin version from the Plugins page in the WordPress admin area"
+      ],
+      "note": "This process can be tedious if you have to do it often, but it's necessary to keep your site running smoothly"
+    },
+    "plugins":{
+  "wordPressProducts": [
+    {
+      "id": "wp-ultimate-csv-importer",
+      "name": "WP Ultimate CSV Importer",
+      "trustedBy": "87K+ customers",
+      "pricing": "Bundled with multiple 3rd party add-ons",
+      "support": "FREE Lifetime Support and Upgrade",
+      "description": "Create Your Dream Website with WP Ultimate CSV Importer. Import new bulk entries as CSV, XML, or Excel file content, update existing WordPress records, and export any data as CSV, Excel or other file format using our plugin, all in a fast and safe way.",
+      "features": [
+        "Supports data import and export for top-performing WordPress plugins (Yoast, WPML, WooCommerce, JetEngine, ACF, Toolset, etc.)",
+        "Built-in WooCommerce plugin data import support",
+        "Advanced features: import/export filters, rollback to previous state, maintenance mode",
+        "Scheduling import and export process using FTP/SFTP or URL",
+        "Helps with SEO jobs, online marketing, and other aspects"
+      ],
+      "supportedFormats": ["CSV", "XML", "Excel"],
+      "useCases": [
+        "Bulk data import",
+        "Data updates",
+        "Data export",
+        "E-commerce site building",
+        "SEO and marketing"
+      ]
+    },
+    {
+      "id": "wp-leads-builder-crm",
+      "name": "WP Leads Builder for CRM",
+      "description": "Configure your business CRM with the Leads Builder for any CRM (WordPress plugin) to capture potential leads and Contacts data.",
+      "supportedForms": [
+        "Ninja Forms",
+        "Gravity Forms",
+        "Contact Form7",
+        "WP Forms",
+        "QuForms",
+        "Caldera Forms"
+      ],
+      "features": [
+        "Captures failed order customer details as Leads",
+        "Captures successful order customer details as Contacts",
+        "Automatic WordPress user data capture as Leads/Contacts",
+        "Custom fields data capture",
+        "Skip duplicate data option",
+        "Assign Leads to salespeople with Round Robin setup",
+        "Unlimited form integration support"
+      ],
+      "functionality": "Captures integrated third-party forms field data from WordPress and sends it to configured CRM Leads/Contacts"
+    },
+    {
+      "id": "wp-ultimate-exporter",
+      "name": "WP Ultimate Exporter",
+      "description": "Secure your site data with regular backups. Export data from your website in various file formats with advanced filtering options.",
+      "supportedFormats": ["CSV", "XML", "JSON", "XLSX", "TSV", "XLS"],
+      "features": [
+        "Advanced filters for exporting specific data (category, period, status, author, specific fields)",
+        "Scheduling feature for periodic backups",
+        "Compatible with third-party plugins (ACF, WPML, Yoast, Rank Math, WooCommerce, etc.)"
+      ],
+      "exportableData": [
+        "Posts",
+        "Pages",
+        "Custom posts",
+        "Tags",
+        "Categories",
+        "Taxonomies",
+        "Users",
+        "Comments",
+        "Customer reviews",
+        "WooCommerce Orders, Products, Variations, Attributes, Subscriptions, Customers"
+      ]
+    },
+    {
+      "id": "easy-inventory-stock-manager",
+      "name": "Easy Inventory and Stock Manager for WooCommerce",
+      "description": "Monitor and manage product quantities, SKUs, stock statuses, and price adjustments from a centralized dashboard.",
+      "features": [
+        "Real-time stock insights (low stock, out of stock, fast-selling items)",
+        "Bulk update stock and pricing",
+        "Export inventory reports to CSV or Excel",
+        "Centralized dashboard management"
+      ],
+      "benefits": [
+        "Eliminates need to jump between product pages",
+        "Helps avoid overselling",
+        "Maintains accurate stock data",
+        "Ideal for store owners and warehouse teams"
+      ],
+      "targetUsers": [
+        "WooCommerce store owners",
+        "Warehouse management teams",
+        "Physical product managers"
+      ]
+    },
+    {
+  "trialSection": {
+    "title": "Create Your Trial Now",
+    "description": "Try the full feature of WP Ultimate CSV Importer with two flexible trial options. You can either opt for the All-in-one Trial, which provides a complete WordPress setup with all essential plugins and themes, or choose from our Prebuilt Demo Sites, tailored for specific use cases.",
+    "benefits": "With these trials, you get instant access to a fully configured WordPress environment, allowing you to test the plugin's features effortlessly. Whether you need a general setup or a specialized demo site, we have the right option for you.",
+    "trialOptions": [
+      {
+        "name": "All-in-one Trial",
+        "description": "Complete WordPress setup with all essential plugins and themes"
+      },
+      {
+        "name": "Prebuilt Demo Sites",
+        "description": "Tailored demo sites for specific use cases"
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions (FAQs)",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What if I get stuck with an error during import/export?",
+          "answer": "If you encounter any issues while importing or exporting data, don't worry! Our team is active to help you throughout your trial journey. You can check our troubleshooting guide for common errors and solutions. If you need further assistance feel free to reach out to us via the live chat provided at the bottom right corner or email us at support@smackcoders.com."
+        },
+        {
+          "id": 2,
+          "question": "Where can I get sample files?",
+          "answer": "We provide ready-to-use sample CSV and XML files to help you test the plugin effortlessly. You can download these files directly from our documentation or within this Sample files blog. These sample files include preformatted data to ensure smooth imports."
+        },
+        {
+          "id": 3,
+          "question": "How can I learn the steps to follow? Where can I find helpful guides?",
+          "answer": "Our plugin comes with step-by-step documentation, video tutorials, and in-app help links to guide you through the entire import/export process. Visit our Help Docs or check out our YouTube channel for detailed tutorials."
+        },
+        {                                                                         
+          "id": 4,
+          "question": "Is the trial extendable?",
+          "answer": "Yes! The trial period lasts for 3 days, but if you need more time to explore, simply contact our team. We can extend your trial for an additional 4 days upon request."
+        },
+        { 
+          "id": 5,
+          "question": "Where can I contact for any pre-sale queries?",
+          "answer": "If you have any questions about pricing, features, or how the plugin works, our team is happy to assist you. You can contact us via Live Chat on our website, email us at support@smackcoders.com, or submit a ticket through our support portal."
+        }
+      ]
+    },
+    "supportContacts": {
+      "liveChat": "Available at bottom right corner of website",
+      "email": "support@smackcoders.com",
+      "supportPortal": "Ticket submission available"
+    },
+    "resources": {
+      "documentation": "Help Docs",
+      "videoTutorials": "YouTube channel",
+      "sampleFiles": "Available in documentation and Sample files blog",
+      "troubleshootingGuide": "Available for common errors and solutions"
+    },
+    "trialDetails": {
+      "defaultDuration": "3 days",
+      "extensionOption": "Additional 4 days upon request"
+    }
+  }
+},{
+  "plugins": [
+    {
+      "id": "csv-importer-free",
+      "name": "WP Ultimate CSV Importer – Free Version",
+      "purpose": "Import posts, pages, users, custom post types, and more. Ideal for small migrations, or saving time on manual input.",
+      "category": "Data Management",
+      "useCases": [
+        "Small data migrations",
+        "Bulk content import",
+        "Time-saving automation",
+        "Manual input replacement"
+      ]
+    },
+    {
+      "id": "leads-builder",
+      "name": "CRM Lead Capture Addons",
+      "purpose": "Sync WordPress form data to Zoho, Vtiger, Salesforce, Freshsales, and others. Light, and efficient, even at the free level.",
+      "category": "CRM Integration",
+      "supportedCRMs": [
+        "Zoho",
+        "Vtiger",
+        "Salesforce",
+        "Freshsales"
+      ],
+      "features": [
+        "Lightweight",
+        "Efficient performance",
+        "Free tier available",
+        "Form data synchronization"
+      ]
+    },
+    {
+      "id": "follow-up-email",
+      "name": "Email Follow-Up Tools",
+      "purpose": "Send automated emails for WooCommerce like review requests, thank-yous, & follow-ups—triggered by customer actions.",
+      "category": "Email Automation",
+      "platform": "WooCommerce",
+      "automationTypes": [
+        "Review requests",
+        "Thank-you emails",
+        "Follow-up emails"
+      ],
+      "triggers": "Customer actions"
+    },
+    {
+      "id": "easy-inventory-stock-manager",
+      "name": "Easy Inventory & Stock Manager",
+      "purpose": "Track WooCommerce stock levels, edit product data, and bulk update prices—all from a clean, centralized interface.",
+      "category": "Inventory Management",
+      "platform": "WooCommerce",
+      "features": [
+        "Stock level tracking",
+        "Product data editing",
+        "Bulk price updates",
+        "Centralized interface"
+      ]
+    },
+    {
+      "id": "visual-email-designer",
+      "name": "Email Customizer for WooCommerce",
+      "purpose": "Visually brand your WooCommerce emails with logos, colors, and social links—no code required, just simple customization.",
+      "category": "Email Customization",
+      "platform": "WooCommerce",
+      "customizationOptions": [
+        "Logo integration",
+        "Color schemes",
+        "Social media links",
+        "Visual branding"
+      ],
+      "requirements": "No coding skills needed"
+    }
+  ]
+}
+  ]
+}
+  }
+}
+}
+}
